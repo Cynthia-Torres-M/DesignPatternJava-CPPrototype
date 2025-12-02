@@ -4,21 +4,9 @@ import org.example.util.Color;
 
 public abstract class Zapato implements Cloneable {
 
-    private String talla;
-    private Color color;
-    private String material;
-
-    public void setColor(Color color) {
-        this.color = color;
-    }
-
-    public void setTalla(String talla) {
-        this.talla = talla;
-    }
-
-    public void setMaterial(String material) {
-        this.material = material;
-    }
+    protected String talla;
+    protected Color color;
+    protected String material;
 
     public Zapato(String talla, Color color, String material) {
         this.talla = talla;
